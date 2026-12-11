@@ -143,8 +143,7 @@ def main():
     """Runs the program, gets the inverter and connections data and plots them on a graph
     
     Input:
-        connections, 3D array of floats, all connections, Axis 0: a connection, Axis 1: x pos or y pos, Axis 2: initial or final 
-        component 
+
     Output:
      
     """
