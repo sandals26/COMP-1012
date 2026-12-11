@@ -140,14 +140,24 @@ def plotConnections(connections):
 
 
 def main():
+    """Runs the program, gets the inverter and connections data and plots them on a graph
     
+    Input:
+        connections, 3D array of floats, all connections, Axis 0: a connection, Axis 1: x pos or y pos, Axis 2: initial or final 
+        component 
+    Output:
+     
+    """
     solarFile = input("Please enter the name of the solar inverter file > ")
     inverters = openFile(solarFile)
     
     minPower = int(input("Please enter the minimum power output to display > "))
     inverterArr = filterByPower(inverters, minPower)
     
+    #Using the size formula gicen by assignment, multiplying by constant 0.04 because that makes it look good
+    # inverterArr[:,2] is all the power outputs because inverterArr[i][2] is an individual inverters power output
     size = (inverterArr[:,2] ** 2) * 0.04
+    #inverterArr[:,0] is all the inverter x pos, and inverterArr[:,1] is all the Y pos
     plt.scatter(inverterArr[:,0], inverterArr[:,1], s=size, c='r', alpha=0.6)
     
     
