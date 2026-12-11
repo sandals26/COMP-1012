@@ -1,3 +1,11 @@
+"""KarpenkoNickA4Q2
+COMP 1012 SECTION A01
+INSTRUCTOR Saulo Santos
+ASSIGNMENT: A4 Question 2
+AUTHOR Nick Karpenko
+VERSION 2026-Dec-11
+PURPOSE: to model a water distribution network and to give engineers the tools to analyze it
+"""
 class Junction():
     
     def __init__(self, name, juncType):
@@ -70,16 +78,40 @@ def checkConnection(junc1Name, junc2Name, juncDict):
     return otpMsg
 
 def findPath(juncDict, start:Junction, end:Junction, visited):
+    """Finds out if there is a path from selected junction to selected other junction
+    
+    Input:
+        juncDict: dictionary of all junctions, key: name of junction it holds the junction object with coresponding 
+        name
+        start: Junction, the junction object where the path search starts from
+        end: Junction, the target destination
+        visited: list of Junctions, every junctino this program has 'visited'
+    Output:
+        bool, True if there is a path False if not
+    """
+    #Assumes no path until one is found
     hasFound = False
+    #Marks this junction as "visited" so no junction loops back to one it already went to
     visited.append(start)
+    #For every pipe in the junction
     for i in start.pipes:
+        #Checks if the path has been found (saves time on checking if all paths)
         if not hasFound:
+            #otherJunc is the junction which is connected by this pipe
             otherJunc = juncDict[i.getOtherJunc(start.name)]
-            if not( otherJunc in visited):
+            #Makes sure that the other junction is not one that was visited
+            if not(otherJunc in visited):
+                #returns "true" if the other one is the target pipe
                 if otherJunc == end:
                     hasFound = True
+                #Runs search until all connected juncs have been visited
                 else:
                     hasFound = findPath(juncDict, otherJunc, end, visited)
+    #Pretty much, runs search on start, goes to second pipe which goes to next, until hits end and then returns true.
+    # If it hits a dead end it returns to closest previous junction with available pipe (otherJunc) to search.
+    # Doesn't run in circles because it never visits a junction it already has visited. The reason their shown as 
+    # visited before anything else is done is because the entire time this is runnning, each junction is "searching"
+    # for the target, thus it is treated as if it has alrady been completley visited.
     return hasFound
 
 def totalWaterFlow(juncList):
