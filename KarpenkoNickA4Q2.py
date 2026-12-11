@@ -60,6 +60,16 @@ class Pipe():
         return returnStr
 
 def checkConnection(junc1Name, junc2Name, juncDict):
+    """Checks if there is a direct connection between given junctions
+    
+    Input:
+        junc1Name: string, the name of the first junction
+        junc2Name: string, the name of the second junction
+        juncDict: the dictionary of all junctions
+    Output:
+        string, output message of if there is a junction connectino or not (or error message if juncs werent
+        recognized)    
+    """
     otpMsg = "ERROR: '{}' is not the name of a junction.".format(junc1Name)
     
     if junc1Name in juncDict:
@@ -115,11 +125,22 @@ def findPath(juncDict, start:Junction, end:Junction, visited):
     return hasFound
 
 def totalWaterFlow(juncList):
+    """Gets the total water flow time of this system. Counts once per pipe
+    
+    Input:
+        juncList: list, list of all junctions
+    Output:
+        float, total water flow time
+    """
+    #initialising variables
     countedJuncs = []
     totalFlow = 0.0
     for i in juncList:
         countedJuncs.append(i.name)
         for j in i.pipes:
+            #Kinda same principle as the recursion problem. Count all conections of given junction, then if any 
+            # junctrion connects to it again we know it is already counted because we counted all pipes of said
+            # junction
             if not (j.getOtherJunc(i.name) in countedJuncs):
                 totalFlow += j.watFloTim
     return totalFlow
