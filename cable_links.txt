@@ -1,0 +1,8 @@
+North_Array_1,North_Array_2
+North_Array_2,North_Array_3
+North_Array_3,North_Array_4
+South_Array_1,South_Array_2
+South_Array_2,South_Array_3
+North_Array_2,South_Array_1
+East_Array_1,East_Array_2
+East_Array_2,East_Array_4

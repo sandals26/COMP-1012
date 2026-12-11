@@ -1,0 +1,5 @@
+policy_id,territory,exposure
+A1,North,1.00
+A2,South,0.50
+A3,North,0.50
+A4,South,1.00

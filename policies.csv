@@ -1,0 +1,193 @@
+policy_id,territory,exposure
+P30001,Winnipeg,1.00
+P30002,Westman,0.50
+P30003,Westman,0.25
+P30004,Interlake,1.00
+P30005, Northern, 1.00
+P30006,Eastman,1.00
+P30007,Winnipeg,1.00
+P30008,Winnipeg,1.00
+P30009,Winnipeg,1.00
+P30010,Westman,1.00
+P30011,Eastman,0.25
+P30012,Interlake,1.00
+P30013,Westman,1.00
+P30014, Winnipeg, 1.00
+P30015,Eastman,1.00
+P30016,Westman,0.50
+P30017,Eastman,0.75
+P30018,Winnipeg,0.50
+P30019,Northern,0.25
+P30020,Westman,1.00
+P30021,Winnipeg,0.25
+P30022,Eastman,1.00
+P30023, Interlake, 0.50
+P30024,Winnipeg,1.00
+P30025,Interlake,0.25
+P30026,Eastman,1.00
+P30027,Eastman,1.00
+P30028,Eastman,0.75
+P30029,Interlake,1.00
+P30030,Interlake,1.00
+P30031,Winnipeg,1.00
+P30032, Winnipeg, 0.75
+P30033,Northern,0.25
+P30034,Westman,1.00
+P30035,Winnipeg,1.00
+P30036,Winnipeg,1.00
+P30037,Northern,1.00
+P30038,Winnipeg,0.50
+P30039,Westman,1.00
+P30040,Winnipeg,1.00
+P30041, Winnipeg, 1.00
+P30042,Winnipeg,1.00
+P30043,Interlake,1.00
+P30044,Eastman,1.00
+P30045,Westman,0.25
+P30046,Interlake,0.50
+P30047,Northern,1.00
+P30048,Winnipeg,1.00
+P30049,Westman,1.00
+P30050, Westman, 1.00
+P30051,Winnipeg,1.00
+P30052,Northern,0.50
+P30053,Westman,1.00
+P30054,Westman,1.00
+P30055,Westman,0.25
+P30056,Interlake,1.00
+P30057,Westman,1.00
+P30058,Interlake,0.50
+P30059, Winnipeg, 1.00
+P30060,Winnipeg,1.00
+P30061,Winnipeg,1.00
+P30062,Northern,1.00
+P30063,Interlake,1.00
+P30064,Winnipeg,1.00
+P30065,Winnipeg,0.75
+P30066,Winnipeg,1.00
+P30067,Winnipeg,0.25
+P30068, Winnipeg, 1.00
+P30069,Eastman,0.50
+P30070,Winnipeg,1.00
+P30071,Interlake,1.00
+P30072,Interlake,0.50
+P30073,Winnipeg,1.00
+P30074,Eastman,1.00
+P30075,Winnipeg,0.50
+P30076,Westman,0.50
+P30077, Winnipeg, 1.00
+P30078,Eastman,0.75
+P30079,Winnipeg,0.25
+P30080,Winnipeg,1.00
+P30081,Winnipeg,0.50
+P30082,Westman,1.00
+P30083,Winnipeg,0.50
+P30084,Winnipeg,1.00
+P30085,Westman,1.00
+P30086, Interlake, 1.00
+P30087,Winnipeg,1.00
+P30088,Winnipeg,1.00
+P30089,Interlake,0.75
+P30090,Winnipeg,1.00
+P30091,Westman,1.00
+P30092,Winnipeg,0.50
+P30093,Westman,0.50
+P30094,Winnipeg,1.00
+P30095, Eastman, 0.50
+P30096,Eastman,0.75
+P30097,Winnipeg,0.25
+P30098,Winnipeg,1.00
+P30099,Winnipeg,0.50
+P30100,Eastman,0.75
+P30101,Winnipeg,1.00
+P30102,Westman,0.25
+P30103,Eastman,1.00
+P30104, Interlake, 1.00
+P30105,Interlake,1.00
+P30106,Northern,1.00
+P30107,Winnipeg,1.00
+P30108,Winnipeg,1.00
+P30109,Westman,1.00
+P30110,Winnipeg,1.00
+P30111,Winnipeg,1.00
+P30112,Winnipeg,0.50
+P30113, Eastman, 0.25
+P30114,Eastman,0.50
+P30115,Winnipeg,1.00
+P30116,Winnipeg,0.50
+P30117,Winnipeg,0.50
+P30118,Interlake,1.00
+P30119,Northern,0.50
+P30120,Interlake,1.00
+P30121,Winnipeg,1.00
+P30122, Westman, 1.00
+P30123,Eastman,0.75
+P30124,Eastman,1.00
+P30125,Westman,1.00
+P30126,Winnipeg,1.00
+P30127,Eastman,0.50
+P30128,Westman,1.00
+P30129,Eastman,1.00
+P30130,Interlake,1.00
+P30131, Winnipeg, 1.00
+P30132,Winnipeg,0.50
+P30133,Westman,0.75
+P30134,Eastman,1.00
+P30135,Winnipeg,1.00
+P30136,Eastman,1.00
+P30137,Westman,1.00
+P30138,Westman,1.00
+P30139,Eastman,1.00
+P30140, Westman, 1.00
+P30141,Westman,0.25
+P30142,Eastman,1.00
+P30143,Winnipeg,0.75
+P30144,Winnipeg,1.00
+P30145,Interlake,0.75
+P30146,Winnipeg,0.75
+P30147,Eastman,0.75
+P30148,Winnipeg,1.00
+P30149, Winnipeg, 0.75
+P30150,Northern,1.00
+P30151,Winnipeg,1.00
+P30152,Winnipeg,0.50
+P30153,Winnipeg,1.00
+P30154,Westman,1.00
+P30155,Winnipeg,0.50
+P30156,Interlake,1.00
+P30157,Interlake,1.00
+P30158, Eastman, 0.75
+P30159,Eastman,0.50
+P30160,Winnipeg,1.00
+P30161,Winnipeg,1.00
+P30162,Westman,1.00
+P30163,Northern,0.25
+P30164,Eastman,0.25
+P30165,Westman,0.50
+P30166,Winnipeg,1.00
+P30167, Interlake, 1.00
+P30168,Westman,0.50
+P30169,Eastman,1.00
+P30170,Winnipeg,0.75
+P30171,Winnipeg,0.75
+P30172,Winnipeg,0.50
+P30173,Winnipeg,1.00
+P30174,Westman,0.50
+P30175,Winnipeg,1.00
+P30176, Eastman, 1.00
+P30177,Westman,1.00
+P30178,Westman,0.50
+P30179,Northern,1.00
+P30180,Winnipeg,1.00
+P30181,Winnipeg,1.00
+P30182,Winnipeg,1.00
+P30183,Interlake,0.50
+P30184,Winnipeg,1.00
+P30185, Westman, 0.50
+P30186,Interlake,1.00
+P30187,Winnipeg,0.75
+P30188,Westman,1.00
+P30189,Winnipeg,1.00
+P30190,Westman,0.50
+P30191,Eastman,0.75
+P30192,Eastman,1.00

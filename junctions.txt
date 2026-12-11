@@ -1,0 +1,10 @@
+Deacon_Reservoir,storage_tank
+Central_Pump,pump		
+Treatment_Plant,treatment_plant
+South_Tank,storage_tank
+East_Valve,valve
+Wilkes_Valve,valve
+Industrial_Zone,consumer
+Harbor_Tank,storage_tank
+Remote_Reservoir,reservoir
+Remote_Consumer,consumer

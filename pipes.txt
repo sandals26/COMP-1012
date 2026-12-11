@@ -1,0 +1,10 @@
+Deacon_Reservoir,Central_Pump,3.5
+Central_Pump,Treatment_Plant,5.0
+Treatment_Plant,South_Tank,4.0
+Deacon_Reservoir,East_Valve,2.5
+South_Tank,Wilkes_Valve,3.0
+South_Tank,Industrial_Zone,6.5
+East_Valve,Industrial_Zone,8.0
+Harbor_Tank,Remote_Reservoir,7.0
+Remote_Reservoir,Remote_Consumer,5.5
+Unknown_Junction,North_Tank,4.0
