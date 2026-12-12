@@ -77,17 +77,45 @@ class Junction():
 class Pipe():
 
     def __init__(self, junc1, junc2, watFloTim):
+        """Initialises object
+        Input:
+            self: Pipe, this object
+            junc1: Junction, junction which pipe connects to
+            junc2: Junction, other junction which pipe connects to
+            watFloTim: float, the water flow time of pipe
+        Output:
+            
+        """
         self.junc1 = junc1
         self.junc2 = junc2
         self.watFloTim = watFloTim
         
     def __str__(self):
+        """Returns string when object is typecast into string
+        Input:
+            self: Pipe, this object
+        Output:
+            string, the output message
+        """
         return "{} and {} are connected by a pipe with a water transit time of {} min.".format(self.junc1.name, self.junc2.name, self.watFloTim)
     
     def getWatFloTim(self):
+        """Returns water flow time
+        Input:
+            self: Pipe, this object
+        Output:
+            float, water flow time
+        """
         return self.watFloTim
     
     def getOtherJunc(self, juncName):
+        """Returns connecting junction from junction name
+        Input:
+            self: Pipe, this object
+            juncName: string, the name of the junction which is being searched from
+        Output:
+            float, water flow time
+        """
         returnStr = ""
         
         if self.junc1.name == juncName:
@@ -189,7 +217,14 @@ def totalWaterFlow(juncList):
     
     
 def main():
+    """Runs program, gets the junction and pipe file and loads them into a list of junctions and dictionary of
+    junctions, then runs the tools loop.
     
+    Input:
+
+    Output:
+
+    """
     juncFile = input("Please enter the name of the junction file > ")
     juncList = []
     juncDict = dict()
@@ -198,7 +233,10 @@ def main():
         for line in myFile:
             
             splitLine = line.split(",")
+            #Splitline[-1] is the end, has \n, thus it is stripped to remove
             splitLine[-1] = splitLine[-1].strip()
+            #junction file contains the name and type of junction at positions 0 and 1, thus it is loaded
+            # onto the junction
             myJunc = Junction(splitLine[0], splitLine[1])
             
             juncList.append(myJunc)
@@ -211,14 +249,18 @@ def main():
         for line in myFile:
             
             splitLine = line.split(",")
+            #Splitline[-1] is the end, has \n, thus it is stripped to remove
             splitLine[-1] = splitLine[-1].strip()
             
+            #splitLine[0] and [1] are the names of the two connecting junctions, strings
             junc1 = splitLine[0]
             junc2 = splitLine[1]
             
             if junc1 in juncDict and junc2 in juncDict:
                 
+                #splitLine[2] is the water flow time of the pipe
                 newPipe = Pipe(juncDict[junc1], juncDict[junc2], float(splitLine[2]))
+                #Both the list and dictionary are references to objects, thus it affectslist as well
                 juncDict[junc1].addPipe(newPipe)
                 juncDict[junc2].addPipe(newPipe)
                         
