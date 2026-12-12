@@ -9,27 +9,69 @@ PURPOSE: to model a water distribution network and to give engineers the tools t
 class Junction():
     
     def __init__(self, name, juncType):
+        """Initialises object
+        
+        Input:
+            self: Junction, this object
+            name: string, name of junction
+            juncType: string, type of junction it is
+        Output:
+
+        """
         self.name = name
         self.juncType = juncType
+        #A list of pipes
         self.pipes = []
     
     def __str__(self):
+        """Returns string when object is typecast into string
+        Input:
+            self: Junction, this object
+        Output:
+            string, the output message
+        """
         stringOtp = "{} is a {} junction connected to: ".format(self.name, self.juncType)
+        #Acounts for variable number of pipes in list
         for i in range(len(self.pipes)-1):
             stringOtp += "{}, ".format(self.pipes[i].getOtherJunc(self.name))
         stringOtp += "{}".format(self.pipes[-1].getOtherJunc(self.name))
         return stringOtp
     
     def getName(self):
+        """Returns objects name
+        Input:
+            self: Junction, this object
+        Output:
+            string, this junctions name
+        """        
         return self.name
     
     def getType(self):
+        """Returns junction type
+        Input:
+            self: Junction, this object
+        Output:
+            string, this junctions type
+        """
         return self.juncType
     
     def addPipe(self, pipe):
+        """Adds pipe object into a list of all pipes within this object
+        Input:
+            self: Junction, this object
+            pipe: Pipe, pipe object connecting this junction
+        Output:
+            
+        """
         self.pipes.append(pipe)
         
     def getPipes(self):
+        """Returns pipe list of this object
+        Input:
+            self: Junction, this object
+        Output:
+            list, list of objects pipes
+        """
         return self.pipes
    
 class Pipe():
